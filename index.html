@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defektolog yordamchi bot — bolangiz nutqi va rivojlanishi uchun</title>
+<meta name="description" content="Defektologiya bo'yicha Telegram bot: nutq, diqqat, o'qish va rivojlanish mashqlari, maslahatlar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">Defektolog<span>bot</span></a>
+  <nav>
+    <a href="#imkoniyat">Imkoniyatlar</a>
+    <a href="#yosh">Yosh bo'yicha</a>
+    <a href="#savol">Savollar</a>
+    <a class="btn small" href="https://t.me/SIZNING_BOT_NOMI" target="_blank" rel="noopener">Botni ochish</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Bolangizning nutqi va rivojlanishi uchun kundalik yordamchi</h1>
+    <p>Bot defektolog maslahatlari asosida tayyor mashqlar beradi, nutq va diqqat rivojini kuzatadi, savollaringizga javob topadi.</p>
+    <div class="cta">
+      <a class="btn" href="https://t.me/SIZNING_BOT_NOMI" target="_blank" rel="noopener">Telegramda boshlash</a>
+      <a class="btn ghost" href="#imkoniyat">Nimalar qila oladi</a>
+    </div>
+    <p class="note">Bot tashxis qo'ymaydi. U mutaxassis maslahatini almashtirmaydi, balki uyda mashq qilishga yordam beradi.</p>
+  </div>
+
+  <div class="phone" aria-label="Bot bilan suhbat namunasi">
+    <div class="phone-head"><span class="ava">D</span><div><b>Defektolog bot</b><small>onlayn</small></div></div>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="replies" id="replies"></div>
+  </div>
+</section>
+
+<section id="imkoniyat" class="block">
+  <h2>Bot nimalar qila oladi</h2>
+  <div class="grid">
+    <article class="f f1"><h3>Kunlik mashqlar</h3><p>Har kuni 10–15 daqiqalik nutq, diqqat va xotira mashqlari.</p></article>
+    <article class="f f2"><h3>Artikulyatsion gimnastika</h3><p>Til va lab mashqlari rasmli tushuntirish bilan, qadam-baqadam.</p></article>
+    <article class="f f3"><h3>Rivojlanish kuzatuvi</h3><p>Bola yutuqlarini yozib boring va haftalik natijani ko'ring.</p></article>
+    <article class="f f4"><h3>Savol-javob</h3><p>«Bola gapirmayapti», «harflarni aralashtiradi» kabi savollarga tushunarli javoblar.</p></article>
+    <article class="f f5"><h3>Mutaxassisga yo'llanma</h3><p>Qachon defektologga, logopedga yoki nevrologga borish kerakligini bilib oling.</p></article>
+    <article class="f f6"><h3>Ota-onalar uchun maslahat</h3><p>Bola bilan uyda o'ynash, o'qish va muloqot qilish bo'yicha qisqa qo'llanmalar.</p></article>
+  </div>
+</section>
+
+<section id="yosh" class="block alt">
+  <h2>Yosh bo'yicha nimaga e'tibor berish kerak</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-age="a1">1–3 yosh</button>
+    <button role="tab" aria-selected="false" data-age="a2">3–5 yosh</button>
+    <button role="tab" aria-selected="false" data-age="a3">5–7 yosh</button>
+  </div>
+  <div class="tabpanel" id="agepanel"></div>
+</section>
+
+<section id="savol" class="block">
+  <h2>Ko'p so'raladigan savollar</h2>
+  <div class="faq">
+    <details><summary>Bot defektolog o'rnini bosadimi?</summary><p>Yo'q. Bot uyda mashq qilish va maslahat olish uchun yordamchi. Tashxis va davolash rejasini faqat mutaxassis beradi.</p></details>
+    <details><summary>Qaysi yoshdagi bolalar uchun?</summary><p>1 yoshdan 7 yoshgacha bo'lgan bolalar ota-onalari uchun mo'ljallangan.</p></details>
+    <details><summary>Bot pullikmi?</summary><p>Asosiy mashqlar bepul. Sozlamalarni o'zingiz o'zgartirishingiz mumkin.</p></details>
+    <details><summary>Bola ma'lumotlari saqlanadimi?</summary><p>Faqat siz kiritgan yosh va mashq natijalari saqlanadi. Uchinchi shaxslarga berilmaydi.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <h2>Birinchi mashqni hoziroq boshlang</h2>
+  <a class="btn" href="https://t.me/SIZNING_BOT_NOMI" target="_blank" rel="noopener">Botni ochish</a>
+</section>
+</main>
+
+<footer><p>© 2026 Defektolog bot. Ushbu sayt ma'lumot uchun, tibbiy tashxis emas.</p></footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
